@@ -30,7 +30,7 @@
   "type": "module",
   "devDependencies": {
     "@eslint/js": "^9.39.1",
-    "@playwright/test": "^1.40.0",
+    "@playwright/test": "^1.57.0",
     "@types/jest": "^29.5.11",
     "eslint": "^9.39.1",
     "eslint-config-prettier": "^10.1.8",
@@ -39,8 +39,8 @@
     "jest": "^29.7.0",
     "jest-environment-jsdom": "^29.7.0",
     "jsdom": "^23.0.0",
-    "lint-staged": "^16.2.6",
-    "prettier": "^3.6.2"
+    "lint-staged": "^16.2.7",
+    "prettier": "^3.7.4"
   },
   "lint-staged": {
     "*.js": [
